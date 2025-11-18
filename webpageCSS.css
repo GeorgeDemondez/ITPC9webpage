@@ -1,0 +1,88 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Georgia', serif; /* More academic look */
+    background-color: #e9f1fa; /* Light blue-gray background for a soft, academic feel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333; /* Default text color */
+}
+
+/* Main container for the content */
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+    max-width: 700px;
+    width: 90%;
+}
+
+/* Logo styling */
+.logo img {
+    width: 160px; /* Slightly bigger logo */
+    height: auto;
+    margin-bottom: 30px;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+
+/* Styling for the paragraphs */
+.content .paragraph {
+    font-size: 1.4em;
+    color: #333;
+    margin: 20px 0;
+    line-height: 1.6; /* Better line spacing */
+}
+
+/* First paragraph for emphasis */
+.content .paragraph:first-child {
+    font-weight: bold;
+    color: #0066cc; /* School-related blue */
+}
+
+/* Adding a light gray background to the content area for subtle contrast */
+.container {
+    background: linear-gradient(145deg, #ffffff, #f1f8ff); /* Light gradient */
+}
+
+/* Paragraph Hover effect: Slight text-shadow to give it a subtle interactive feel */
+.content .paragraph:hover {
+    color: #005bb5;
+    cursor: pointer;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: A slight underline for links if there are any in the future */
+a {
+    text-decoration: none;
+    color: #0066cc;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .logo img {
+        width: 120px; /* Adjust logo size for smaller screens */
+    }
+
+    .content .paragraph {
+        font-size: 1.1em; /* Adjust font size for better readability */
+    }
+}
